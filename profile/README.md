@@ -24,9 +24,9 @@ foundation that teams can own and extend.
 
 Everything begins in the main repository: **[OpenRobOps/oro](https://github.com/OpenRobOps/oro)**.
 Its README covers the architecture, a quick start with Docker Compose, and
-how to connect your first robot. Prefer to try it without hardware? Spin up
-the [Flatland simulator](https://github.com/OpenRobOps/sim-flatland) and
-point it at your ORO instance. Dashboards, data sources, actions and the rest
+how to connect your first robot. Prefer to try it without hardware? Pick one
+of the ready-to-run robots in [oro-examples](https://github.com/OpenRobOps/oro-examples)
+(TurtleBot3 Gazebo or Flatland) and point it at your ORO instance. Dashboards, data sources, actions and the rest
 of the configuration are managed as code with the
 [`oro` CLI](https://github.com/OpenRobOps/oro-cli).
 
@@ -39,6 +39,7 @@ of the configuration are managed as code with the
 | [iso21423](https://github.com/OpenRobOps/iso21423) | ISO 21423 (mobile robot interoperability) SDKs and reference material, including the `@openrobops/iso21423` TypeScript SDK and the `iso21423` Python library. |
 | [iso21423_ros](https://github.com/OpenRobOps/iso21423_ros) | ROS 2 ↔ ISO 21423 connector: connects any ROS 2 robot to OpenRobOps or any other ISO 21423 fleet manager. Configuration only for Nav2 robots, Python hooks for everything else. |
 | [sim-flatland](https://github.com/OpenRobOps/sim-flatland) | Lightweight 2D ROS 2 / Nav2 simulated robot for developing and testing against ORO without hardware. |
+| [oro-examples](https://github.com/OpenRobOps/oro-examples) | Ready-to-run example robots connected to ORO, each with its ORO configuration: a TurtleBot3 Gazebo simulation and a Flatland 2D / Nav2 simulation. |
 | [openrmf-oro-adapter](https://github.com/OpenRobOps/openrmf-oro-adapter) | Open RMF fleet adapter for OpenRobOps. |
 | [openrmf-oro-demo](https://github.com/OpenRobOps/openrmf-oro-demo) | Demo of OpenRobOps with the Open RMF adapter. |
 | [mosquitto-go-auth](https://github.com/OpenRobOps/mosquitto-go-auth) | Fork of the Mosquitto auth plugin used by ORO's broker (patched MongoDB driver). |
